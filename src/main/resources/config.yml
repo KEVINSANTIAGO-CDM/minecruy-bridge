@@ -1,7 +1,9 @@
+
 api:
-  url: "https://minecruy-api.TU-SUBDOMINIO.workers.dev"
+  url: "https://minecruyapi.kevinsanti15190.workers.dev"
   token: ""
 
 settings:
   check-interval-seconds: 30
   test-mode: true
+  
