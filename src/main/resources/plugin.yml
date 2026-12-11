@@ -1,0 +1,9 @@
+name: MinecruyBridge
+version: 1.0.0
+main: com.minecruy.bridge.MinecruyBridge
+api-version: '26.3'
+author: MINECRUY
+description: Conexion segura entre MINECRUY Store y Minecraft
+depend:
+  - LuckPerms
+  
