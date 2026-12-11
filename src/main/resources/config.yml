@@ -1,0 +1,7 @@
+api:
+  url: "https://minecruy-api.TU-SUBDOMINIO.workers.dev"
+  token: ""
+
+settings:
+  check-interval-seconds: 30
+  test-mode: true
